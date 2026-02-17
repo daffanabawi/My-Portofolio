@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daffa Nabawi</title>
+    <link rel="icon" href="/image/logoD.png">
+    <link href="./style.css" rel="stylesheet" />
+  </head>
+  <body class="bg-[#FFFFDD] m-0 overflow-y-scroll">
+    <div
+      id="top"
+      class="sticky hover:bg-[#004030] transition-colors duration-200 ease-in-out cursor-pointer top-0 z-50 flex justify-between h-[50px] lg:h-[100px]"
+    >
+      <img
+        id="noHoverImg"
+        class="w-12 h-12 mx-4 lg:w-17 lg:h-17 my-auto items-center block"
+        src="/image/logoD.png"
+      />
+      <img
+        id="hoverImg"
+        class="w-12 h-12 mx-4 lg:w-17 lg:h-17 my-auto items-center hidden"
+        src="/image/Dhover.png"
+      />
+      <div
+        id="listMenu"
+        class="flex relative px-4 mx-4 lg:mx-12 lg:px-8 my-auto items-center"
+      >
+        <div class="group">
+          <div
+            id="pointLeft"
+            class="bg-[#004030] left-0 translate-x-0 absolute w-2 h-2 lg:w-4 lg:h-4"
+          ></div>
+          <div
+            id="pointMid"
+            class="left-1/2 -translate-x-1/2 absolute w-2 h-2 bg-[#004030] lg:w-4 lg:h-4"
+          ></div>
+          <div
+            id="pointRight"
+            class="bg-[#004030] right-0 translate-x-0 absolute w-2 h-2 lg:w-4 lg:h-4"
+          ></div>
+        </div>
+      </div>
+      <div
+        id="divButtonCancel"
+        class="hidden cursor-pointer relative px-4 mx-4 lg:mx-12 lg:px-8 my-auto items-center"
+      >
+        <div
+          id="buttonCancel"
+          class="bg-[#004030] left-1/2 -translate-x-1/2 w-2 h-2 lg:w-4 lg:h-4 absolute flex items-center justify-center"
+        >
+          <div class="relative w-full h-full">
+            <div
+              id="line1"
+              class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-px w-full h-0.5 bg-[#FC6B3F] rounded-full origin-center transition-transform duration-300 lg:h-1 lg:-translate-y-0.5"
+            ></div>
+            <div
+              id="line2"
+              class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-px w-full h-0.5 bg-[#FC6B3F] rounded-full origin-center transition-transform duration-300 lg:h-1 lg:-translate-y-0.5"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      id="menu"
+      class="hidden mx-auto px-auto flex-col justify-center items-start w-fit gap-4 h-[calc(100vh-100px)] lg:h-[calc(100vh-150px)]"
+    >
+      <span
+        id="textHome"
+        class="font-Dubbo font-extrabold text-start text-4xl hover:text-[#004030] transition-colors duration-200 ease-in-out text-[#0046FF] md:text-5xl lg:text-7xl cursor-pointer"
+        ><span class="text-2xl text-[#FC6B3F] font-Futura">1 </span>HOME</span
+      >
+      <span
+        id="textAboutMe"
+        class="font-Dubbo font-extrabold text-start text-4xl hover:text-[#004030] transition-colors duration-200 ease-in-out text-[#0046FF] md:text-5xl lg:text-7xl cursor-pointer"
+        ><span class="text-2xl text-[#FC6B3F] font-Futura">2 </span>ABOUT</span
+      >
+      <span
+        id="pageProject"
+        class="font-Dubbo font-extrabold text-start text-4xl hover:text-[#004030] transition-colors duration-200 ease-in-out text-[#0046FF] md:text-5xl lg:text-7xl cursor-pointer"
+        ><span class="text-2xl text-[#FC6B3F] font-Futura">3 </span
+        >PROJECT</span
+      >
+      <span
+        id="click-here"
+        class="font-Dubbo font-extrabold text-start text-4xl hover:text-[#004030] transition-colors duration-200 ease-in-out text-[#0046FF] md:text-5xl lg:text-7xl cursor-pointer"
+        ><span class="text-2xl text-[#FC6B3F] font-Futura">4 </span
+        >CONTACT</span
+      >
+    </div>
+
+    <div
+      id="pageAboutMe"
+      class="hidden mx-3 px-2 flex-col md:mx-6 py-1 md:h-[calc(100vh-100px)] md:flex-row gap-2"
+    >
+      <span class="font-Dubbo text-[#0046FF] text-3xl md:hidden"
+        >Hi i'am Daffa</span
+      >
+      <img
+        src="/image/maself.png"
+        class="rounded-xl shadow-md md:order-1 md:w-[50vw] h-full"
+      />
+      <div
+        class="bg-[#0046FF] h-1 w-full rounded-full md:w-5 lg:rounded-full md:order-2 md:h-full"
+      ></div>
+      <div class="md:order-3 md:my-auto">
+        <span class="font-Dubbo text-[#0046FF] text-3xl hidden md:block"
+          >Hi i'am Daffa</span
+        >
+        <p
+          class="font-Futura text-sm lg:text-lg first-letter:text-4xl first-letter:float-left text-start"
+        >
+          Thx for visit my portofolio. I know still many lack of my portofolio,
+          but i keep trying to make it better.
+        </p>
+        <p class="font-Futura text-sm lg:text-lg text-start">
+          On my home page i describe myself, yap iam a begginer web developer
+          and i just have some mini project. My project some based on
+          certification project freeCodeCamp. Other of codding i have a new
+          hobby, its a running and i hope i can take a part of marathon!.
+        </p>
+      </div>
+    </div>
+
+    <div
+      id="containerCardMproj"
+      class="relative w-full my-10 hidden md:flex-wrap md:justify-center md:gap-4 lg:gap-6"
+    ></div>
+    <div id="contact" class="hidden h-[calc(100vh-100px)] lg:py-5">
+      <div class="flex flex-col inset-0 items-center w-full px-3">
+        <span
+          class="font-Futura text-[#004030] text-center text-2xl lg:text-4xl"
+          >Contact & social Media</span
+        >
+
+        <hr class="border-0 bg-[#004030] h-1 rounded-full w-full" />
+        <div class="flex flex-col my-auto lg:flex-row">
+          <div class="flex flex-col gap-2 relative lg:basis-1/2">
+            <span
+              class="text-justify text-[#004030] font-Futura lg:text-xl lg:pr-[10vw]"
+              >If you want to contact me, i have more sosial media to connect
+              with me. Like Below here!</span
+            >
+            <div class="flex flex-row mx-auto lg:mx-0">
+              <span
+                class="text-[#FC6B3F] font-Futura text-xl hover:bg-[#004030] transition-colors duration-200 ease-in-out w-fit p-1 cursor-pointer"
+                ><a target="_blank" href="https://github.com/daffanabawi"
+                  >Github</a
+                ></span
+              >
+              <span
+                class="text-[#FC6B3F] font-Futura text-xl hover:bg-[#004030] transition-colors duration-200 ease-in-out w-fit p-1 cursor-pointer"
+                ><a
+                  target="_blank"
+                  href="https://www.linkedin.com/in/daffa-nabawi/"
+                  >LinkedIn</a
+                ></span
+              >
+              <span
+                class="text-[#FC6B3F] font-Futura text-xl hover:bg-[#004030] transition-colors duration-200 ease-in-out w-fit p-1"
+                ><a
+                  target="_blank"
+                  href="https://www.instagram.com/daffa_nabawi/"
+                  >Instagram</a
+                ></span
+              >
+            </div>
+          </div>
+          <form
+            id="formMail"
+            class="w-full md:w-[80vh] my-auto mx-auto h-auto bg-[#004030] shadow-xl rounded-xl basis-1/2"
+          >
+            <span class="p-5 font-Futura text-[#FFFFDD]">email</span>
+            <div class="flex flex-col p-5 gap-5">
+              <input
+                id="inpName"
+                name="name"
+                type="text"
+                placeholder="Your Name"
+                class="bg-[#FFFFDD] rounded-md p-2"
+              />
+              <input
+                id="inpMail"
+                name="email"
+                type="email"
+                placeholder="Your Email"
+                class="bg-[#FFFFDD] rounded-md p-2"
+              />
+              <textarea
+                id="inpMessage"
+                name="message"
+                type="text"
+                placeholder="Your Message"
+                class="bg-[#FFFFDD] rounded-md p-2"
+              ></textarea>
+              <button
+                class="w-fit p-1 bg-[#FFFFDD] rounded-lg shadow-xl font-Futura text-[#004030] hover:bg-[#FC6B3F] transition-colors duration-200 ease-in-out cursor-pointer"
+                type="submit"
+              >
+                Send Now
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="bottom"
+      class="flex flex-col items-center sm:flex-row relative bg-[#FFFFDD] min-h-[calc(100vh-100px)]"
+    >
+      <div class="flex-1 basis-1/2 w-full hidden md:block">
+        <img
+          src="/image/myself.png"
+          alt=""
+          class="mx-auto md:w-[250px] md:h-[250px] lg:w-[350px] lg:h-[350px]"
+        />
+      </div>
+      <div id="oke" class="flex-1 basis-1/2 h-full py-5 px-4 w-full relative">
+        <div
+          id="introduce"
+          class="flex justify-center items-center w-full h-auto"
+        >
+          <div class="flex flex-col w-auto gap-2">
+            <span
+              class="font-Dubbo text-4xl tracking-wide text-[#0046FF] font-extrabold text-center lg:text-6xl"
+              >Hai, It's Me</span
+            >
+            <span
+              class="font-Dubbo text-6xl text-[#0046FF] font-extrabold text-center tracking-[0.234em] lg:text-8xl"
+              >Daffa</span
+            >
+          </div>
+        </div>
+
+        <div class="flex-1 basis-1/2 w-full md:hidden">
+          <img
+            src="/image/myself.png"
+            alt=""
+            class="mx-auto w-[250px] h-[250px]"
+          />
+        </div>
+
+        <div id="description" class="w-auto px-5">
+          <p class="font-Futura text-justify text-[#004030] lg:text-xl">
+            i'am a begginer web developer. Now i'am studying more deeply about
+            technology, and I have a interest about it
+          </p>
+        </div>
+        <div
+          id="tester"
+          class="flex flex-col items-start w-full justify-center py-5 px-5"
+        >
+          <div class="flex flex-row relative mb-2">
+            <img
+              id="add-pin-aboutMe"
+              src="/image/newPin.png"
+              alt="pin"
+              class="opacity-0 transition-opacity duration-500 ease-in-out w-10 absolute top-[-30px] -left-[35px]"
+            />
+            <div
+              id="container-background-aboutMe"
+              class="relative inline-block z-0 transition duration-300 ease-in-out delay-150"
+            >
+              <p
+                id="about-me"
+                class="relative font-Futura text-lg font-bold tracking-wide text-[#004030] h-full z-10 transition duration-1000 ease-in-out cursor-pointer"
+              >
+                More About Me
+              </p>
+              <div
+                id="bar-background-aboutMe"
+                class="absolute top-0 left-0 bg-[#FC6B3F] z-0 rounded-md"
+              ></div>
+            </div>
+          </div>
+
+          <div class="flex flex-row relative mt-2">
+            <img
+              id="add-pin-project"
+              src="/image/newPin.png"
+              alt="pin"
+              class="opacity-0 transition-opacity duration-500 ease-in-out w-10 -rotate-90 absolute bottom-[-30px] -left-[35px]"
+            />
+            <div
+              id="container-background-project"
+              class="relative inline-block z-0 transition duration-300 ease-in-out delay-150"
+            >
+              <p
+                id="project"
+                class="relative font-Futura text-lg font-bold tracking-wide text-[#004030] h-full z-10 transition duration-1000 ease-in-out cursor-pointer"
+              >
+                My Project
+              </p>
+              <div
+                id="bar-background-project"
+                class="absolute top-0 left-0 bg-[#FC6B3F] z-0 rounded-md"
+              ></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="/dist/animation.js"></script>
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
+    <script type="text/javascript">
+      (function () {
+        emailjs.init({
+          publicKey: "yHmcQX-sRDMp7FEaR",
+        });
+      })();
+      document
+        .getElementById("formMail")
+        .addEventListener("submit", function (event) {
+          event.preventDefault();
+          emailjs
+            .sendForm("TNA$A3LP", "template_dkgg6hp", this)
+            .then(() => {
+              console.log("succesful!");
+              this.reset();
+            })
+            .catch((error) => {
+              console.log("failed to send");
+            });
+        });
+    </script>
+  </body>
+</html>

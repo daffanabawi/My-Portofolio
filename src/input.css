@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Cutive+Mono&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Averia+Gruesa+Libre&display=swap');
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Futura Cyrillic Bold';
+  src: url('/font/FuturaCyrillicBold.ttf') format('truetype');
+}
+@font-face{
+  font-family: 'Vantage Regular';
+  src: url('/font/VantageRegular-L3xY5.ttf') format('truetype');
+}
+@font-face{
+  font-family: 'Kesto Personal Use';
+  src: url('/font/Kesto - Personal Use Only.otf') format('truetype');
+}
+@font-face{
+  font-family: 'Martin Demo';
+  src: url('/font/MartinDemoRegular-BWggG.ttf') format('truetype');
+}
+@font-face{
+  font-family: 'Dubbo';
+  src: url('/font/Dubbo.otf') format('truetype');
+}
+@keyframes opacity{
+  from{
+    opacity:100%;
+  }
+  to{
+    opacity:0%; 
+  }
+}
+@keyframes opacityAppear{
+  from{
+    opacity: 0%
+  }
+  to{
+    opacity: 100%
+  }
+}
+@keyframes slide{
+  from{
+    width: 0%;
+    opacity: 0%;
+  }
+  to{
+    width: 100%;
+    opacity:40%;
+  }
+}
+@keyframes slideRight{
+  from{
+    width: 100%;
+    opacity: 40%;
+    transform-origin: left;
+  }
+  to{
+    width: 0%;
+    opacity: 0%;
+    transform-origin: left;
+  }
+}
+
+@keyframes leftToMidMenu{
+  from{
+    left: 0;
+    transform: translateX(0);
+  }
+  to{
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+@keyframes midToLeftMenu{
+  from{
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  to{
+    left: 0;
+    transform: translateX(0);
+  }
+}
+@keyframes rightToMidMenu{
+  from{
+    right: 0;
+    transform: translateX(0);
+  }
+  to{
+    right: 50%;
+    transform: translateX(50%)
+  }
+}
+@keyframes midToRightMenu{
+  from{
+    right: 50%;
+    transform: translateX(50%);
+  }
+  to{
+    right: 0;
+    transform: translateX(0);
+  }
+}
+@keyframes scale{
+  from{
+    transform: scale(0.5);
+  }
+  to{
+    transform: scale(3);
+  }
+}
+
+@keyframes scaleBack{
+  from{
+   transform: scale(3);
+   opacity: 100%;
+  }
+  to{
+  transform: scale(0.5);
+  opacity: 0%;
+  }
+}
+
+@keyframes rotate1{
+  from{
+    transform: rotate(0deg);
+  }
+  to{
+    transform: rotate(45deg);
+  }
+}
+
+@keyframes rotate1Back{
+  from{
+    transform: rotate(45deg);
+  }
+  to{
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes rotate2{
+  from{
+    transform: rotate(0deg);
+  }
+  to{
+    transform: rotate(-45deg);
+  }
+}
+
+@keyframes rotate2Back{
+  from{
+    transform: rotate(-45deg);
+  }
+  to{
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes upMenu {
+  from{
+    transform: translateY(100px);
+    opacity: 0%;
+  }
+  to{
+    transform: translateY(0px);
+    opacity: 100%;
+  }
+}
+
+@keyframes downMenu{
+  from{
+    transform: translateY(0px);
+    opacity: 100%;
+  }
+  to{
+    transform: translateY(100px);
+    opacity: 0%;
+  }
+}
+
+.animate-downMenu{
+  animation: downMenu 0.2s forwards
+}
+.animate-upMenu{
+  animation: upMenu 0.2s forwards
+}
+
+.animate-rotate1{
+  animation: rotate1 0.2s ease forwards
+}
+
+.animate-rotate1Back{
+  animation: rotate1Back 0.2s ease forwards
+}
+
+.animate-rotate2{
+  animation: rotate2 0.2s ease forwards
+}
+
+.animate-rotate2Back{
+  animation: rotate2Back 0.2s ease forwards
+}
+
+.animate-scale{
+  animation: scale 0.2s ease forwards
+}
+
+.animate-scaleBack{
+  animation: scaleBack 0.2s ease forwards
+}
+
+.animate-slide{
+  animation: slide 0.5s forwards
+}
+.animate-slideRight{
+  animation: slideRight 0.5s forwards
+}
+.animate-opacity{
+  animation: opacity 0.2s ease 0.2s forwards
+}
+.animate-opacityAppear{
+  animation: opacityAppear 0.2s 
+}
+.animate-leftToMidMenu{
+  animation: leftToMidMenu 0.2s forwards
+}
+.animate-midToLeftMenu{
+  animate: midToLeftMenu 0.2s forwards
+}
+.animate-rightToMidMenu{
+  animation: rightToMidMenu 0.2s forwards
+}
+.animate-midToRightMenu{
+  animation: midToRightMenu 0.2s forwards
+}
+@theme{
+    --font-cutiveMono: "Cutive Mono", monospace;
+    --font-Averia: "Averia Gruesa Libre", system-ui;
+    --font-Futura: "Futura Cyrillic Bold", monospace;
+    --font-Vantage: "Vantage Regular", sans-serif;
+    --font-Kesto: "Kesto Personal Use", sans-serif;
+    --font-Martin: "Martin Demo", sans-serif;
+    --font-Dubbo: "Dubbo", sans-serif;
+}
